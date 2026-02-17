@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Yatri Healing — Responsive Test Suite
+    ──────────────────────────────────────
+    parallel="classes" → 1 browser per class, max 2 at a time
+    ISuiteListener ensures report is created ONCE and flushed ONCE at the end
+-->
+<suite name="Yatri Healing Responsive Suite" verbose="1"
+       parallel="classes" thread-count="2">
+
+    <listeners>
+        <listener class-name="com.responsive.framework.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <test name="Navigation Bar Tests">
+        <parameter name="viewport" value="DESKTOP_HD"/>
+        <classes>
+            <class name="com.responsive.tests.NavigationBarTest"/>
+        </classes>
+    </test>
+
+    <test name="Homepage Layout Tests">
+        <parameter name="viewport" value="DESKTOP_HD"/>
+        <classes>
+            <class name="com.responsive.tests.HomepageLayoutTest"/>
+        </classes>
+    </test>
+
+    <test name="Contact Page Tests">
+        <parameter name="viewport" value="DESKTOP_HD"/>
+        <classes>
+            <class name="com.responsive.tests.ContactPageTest"/>
+        </classes>
+    </test>
+
+</suite>

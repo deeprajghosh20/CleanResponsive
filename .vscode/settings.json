@@ -1,0 +1,36 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.test.defaultConfig": "testng",
+    "editor.formatOnSave": true,
+    "java.format.enabled": true,
+    "java.saveActions.organizeImports": true,
+
+    "maven.terminal.useJavaHome": true,
+    "maven.executable.path": "",
+
+    // Highlight test annotations
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "storage.type.annotation.java",
+                "settings": { "foreground": "#4FC3F7" }
+            }
+        ]
+    },
+
+    // Java source roots
+    "java.project.sourcePaths": [
+        "src/main/java",
+        "src/test/java"
+    ],
+
+    // Recommended extensions for this project
+    "extensions.ignoreRecommendations": false,
+
+    // File nesting for cleaner explorer
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+        "pom.xml": ".gitignore, .mvn, mvnw, mvnw.cmd",
+        "testng.xml": "*.xml"
+    }
+}

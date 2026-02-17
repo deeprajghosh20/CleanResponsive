@@ -1,0 +1,21 @@
+{
+    "recommendations": [
+        // Java essentials
+        "vscjava.vscode-java-pack",           // Java Extension Pack (Language + Debugger + Maven + Test)
+        "vscjava.vscode-maven",               // Maven for Java
+        "vscjava.vscode-java-test",           // Java Test Runner (TestNG support)
+        "redhat.java",                         // Language Support for Java
+        "vscjava.vscode-java-debug",          // Debugger for Java
+
+        // Test productivity
+        "Gruntfuggly.todo-tree",              // Highlights TODO/FIXME in tests
+        "streetsidesoftware.code-spell-checker",
+
+        // Git
+        "eamodio.gitlens",
+
+        // Helpers
+        "formulahendry.auto-close-tag",
+        "PKief.material-icon-theme"
+    ]
+}

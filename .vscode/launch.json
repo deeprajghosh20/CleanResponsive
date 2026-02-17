@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug Current Test",
+            "request": "launch",
+            "mainClass": "org.testng.TestNG",
+            "args": [
+                "src/test/resources/testng.xml"
+            ],
+            "vmArgs": "-Dheadless=false -Dslow.mo=true -Dslow.mo.ms=500",
+            "cwd": "${workspaceFolder}",
+            "classpath": ["${workspaceFolder}/target/test-classes", "${workspaceFolder}/target/classes"]
+        },
+        {
+            "type": "java",
+            "name": "Debug Single Test Class",
+            "request": "launch",
+            "mainClass": "org.testng.TestNG",
+            "args": [
+                "--testclass", "${input:testClassName}"
+            ],
+            "vmArgs": "-Dheadless=false -Dslow.mo=true"
+        },
+        {
+            "type": "java",
+            "name": "Run Mobile Tests (headless)",
+            "request": "launch",
+            "mainClass": "org.testng.TestNG",
+            "args": ["src/test/resources/testng.xml"],
+            "vmArgs": "-Dheadless=true -Dbrowser=chromium"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "testClassName",
+            "description": "Test class to run (e.g. com.responsive.tests.NavigationBarTest)",
+            "default": "com.responsive.tests.NavigationBarTest",
+            "type": "promptString"
+        }
+    ]
+}

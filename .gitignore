@@ -1,0 +1,10 @@
+target/
+.DS_Store
+*.class
+*.iml
+.idea/
+.vscode/*.log
+node_modules/
+target/allure-results/
+target/screenshots/
+target/reports/
